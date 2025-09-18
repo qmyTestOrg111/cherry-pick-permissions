@@ -1,0 +1,21 @@
+version: "1.0"
+description: "Example showing role-based permission management"
+
+repositories:
+  - repo: "qmyTestOrg111/test222"
+    collaborators:
+      # admin:
+      #   permission: "admin"
+      #   members: ["ti-chi-bot", "maintainer1", "maintainer2"]
+      # maintainer:
+      #   permission: "maintain"
+      #   members: ["developer1", "developer2", "developer3", "developer4"]
+      reviewer:
+        permission: "triage"
+        members: ["liyebin1001-create"]
+      # release-manager:
+      #   permission: "write"
+      #   members: ["release1", "release2"]
+      # contributor:
+      #   permission: "read"
+      #   members: ["external-contributor1", "external-contributor2"]
